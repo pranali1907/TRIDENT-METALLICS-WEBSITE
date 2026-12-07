@@ -1,0 +1,46 @@
+[
+  {
+    "name": "Bearing Housing",
+    "source": "photos/Bearing housing.jpeg",
+    "slug": "bearing-housing",
+    "category": "Cast Components",
+    "crop": { "left": 0.04, "top": 0.2, "width": 0.72, "height": 0.48 },
+    "description": "Precision-cast bearing housing components designed to provide structural support and reliable bearing placement in industrial assemblies."
+  },
+  {
+    "name": "170 N Drum",
+    "source": "photos/170 N drum.jpeg",
+    "slug": "170-n-drum",
+    "category": "Cast Components",
+    "description": "Robust cast drum component manufactured for dependable performance in automotive and industrial applications."
+  },
+  {
+    "name": "872 N Drum",
+    "source": "photos/872 N drum.jpeg",
+    "slug": "872-n-drum",
+    "category": "Cast Components",
+    "description": "Durable cast drum component featuring a solid structure and precision-oriented manufacturing for demanding applications."
+  },
+  {
+    "name": "Bearing Carrier",
+    "source": "photos/Bearing Carrier.jpeg",
+    "slug": "bearing-carrier",
+    "category": "Cast Components",
+    "description": "Engineered cast component designed to support bearing assemblies and ensure reliable integration into mechanical systems."
+  },
+  {
+    "name": "GR Cover",
+    "source": "photos/GR COVER.jpeg",
+    "slug": "gr-cover",
+    "category": "Cast Components",
+    "description": "A company-supplied casting photo. Contact us to discuss application and technical details."
+  },
+  {
+    "name": "Shaft Mass",
+    "source": "photos/Shaft mass.jpeg",
+    "slug": "shaft-mass",
+    "category": "Cast Components",
+    "crop": { "left": 0.04, "top": 0.18, "width": 0.79, "height": 0.52 },
+    "description": "A company-supplied casting photo. Contact us to discuss application and technical details."
+  }
+]
